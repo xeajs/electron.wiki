@@ -1,1 +1,1 @@
-阿斯顿发送到
+[快速开始](https://github.com/xeajs/electron/wiki/快速开始)
