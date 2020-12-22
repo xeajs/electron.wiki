@@ -1,1 +1,1 @@
-Welcome to the electron wiki!
+阿斯顿发送到
