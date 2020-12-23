@@ -8,4 +8,4 @@
 
 [相关文档链接](https://github.com/xeajs/electron/wiki/相关文档链接)
 
-[Q/A](https://github.com/xeajs/electron/wiki/qa)
+[常见问题](https://github.com/xeajs/electron/wiki/常见问题)
