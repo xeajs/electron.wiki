@@ -35,3 +35,14 @@
 答：path/root/src/Render/axios/index.ts 下 有个辅助函数 InjectAbort。用辅助函数包裹一下axios的`AxiosRequestConfig`,则当前请求函数会被注入一个静态方法`abort`;参考 path/root/src/Render/service/Demo.ts；
 
 ```
+
+```
+问：自定义Header如何可拖拽？
+答：在需要拖拽的 dom 元素上绑定类名 drag， 当前 dom 下的元素需要绑定其他事件的，需要在元素上添加类名 no-drag；css类实现已内置；
+    
+<header className="drag">
+    <h1 className="no-drag" onClick={() => {}}>logo</h1>
+    ...
+</header>
+  
+```
