@@ -5,3 +5,5 @@
 [目录结构](https://github.com/xeajs/electron/wiki/目录结构)
 
 [config.js](https://github.com/xeajs/electron/wiki/config.js)
+
+[相关文档链接](https://github.com/xeajs/electron/wiki/相关文档链接)
