@@ -7,3 +7,5 @@
 [config.js](https://github.com/xeajs/electron/wiki/config.js)
 
 [相关文档链接](https://github.com/xeajs/electron/wiki/相关文档链接)
+
+[Q/A](https://github.com/xeajs/electron/wiki/qa)
