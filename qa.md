@@ -23,3 +23,15 @@
     2、path/root/tsconfig.json `paths` 字段
 
 ```
+
+```
+问：如何自定义 antd 主题？
+答：path/root/src/Render/assets/css/antd/index.less;
+
+```
+
+```
+问：axios发起的http请求如何终止|中断？
+答：path/root/src/Render/axios/index.ts 下 有个辅助函数 InjectAbort。用辅助函数包裹一下axios的`AxiosRequestConfig`,则当前请求函数会被注入一个静态方法`abort`;参考 path/root/src/Render/service/Demo.ts；
+
+```
